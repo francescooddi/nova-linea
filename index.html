@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#020608">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>Nova Linea</title>
+<link rel="stylesheet" href="nova.css">
+<style>
+ .code{font-size:2.8rem;font-weight:800;letter-spacing:.08em;color:var(--verde);text-align:center;margin:.1em 0 .05em;
+  text-shadow:0 0 18px #4cff1a66;font-variant-numeric:tabular-nums}
+ .calc{padding-bottom:10px}
+ .calc small{display:block}
+ input.num{text-align:center;font-size:1.3rem;font-weight:700;letter-spacing:.05em}
+ [hidden]{display:none!important}
+ .code{cursor:pointer;min-height:1.25em;line-height:1.25}
+ .code .vuoto{color:#ffffff30;text-shadow:none;letter-spacing:.3em}
+ .piede{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:8px;min-height:52px}
+ .manuale{color:#f59e0b;font-weight:700;font-size:.85rem}
+ button.cal{width:52px;height:52px;padding:0;margin:0;flex:none;border-radius:50%;background:rgba(24,192,255,.14);
+  color:var(--ciano);border:1px solid #18c0ff99;box-shadow:none;display:flex;align-items:center;justify-content:center}
+ .res{display:block;width:100%;text-align:left;text-transform:none;letter-spacing:0;font-weight:400;color:var(--arg);
+  background:rgba(2,8,12,.72);border:1px solid #4cff1a40;border-radius:12px;padding:12px 14px;margin:8px 0;box-shadow:none}
+ .res .n{display:block;font-weight:700;font-size:1.05rem}
+ .res .ip{display:block;font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--ciano);font-size:1.3rem;margin-top:2px}
+ .res .nt{color:#9fb0ba;font-size:.8rem}
+ .res.lib{opacity:.5}
+ .res:active{border-color:var(--verde)}
+ .ipbox{display:flex;align-items:center;gap:2px;margin:6px 0;padding:0 14px;border-radius:12px;background:rgba(2,8,12,.78);
+  border:1px solid #18c0ff88;font-family:ui-monospace,Menlo,Consolas,monospace}
+ .ipbox:focus-within{border-color:var(--verde);box-shadow:0 0 10px #4cff1a66}
+ .ipbox .pre{color:var(--ciano);font-size:1.35rem;font-weight:700;white-space:nowrap}
+ .ipbox input[type=text],.ipbox input{flex:1;min-width:0;width:auto;margin:0;padding:14px 4px;border:0!important;background:transparent!important;box-shadow:none!important;border-radius:0;
+  color:#fff;font:inherit;font-size:1.35rem;font-weight:700;outline:0;letter-spacing:.05em}
+ #popup{position:fixed;inset:0;background:#000c;z-index:20;display:flex;align-items:center;justify-content:center;padding:16px}
+ #popup .dlg{width:100%;max-width:420px;margin:0;background:rgba(2,8,12,.96)}
+ #popup h1{margin-top:0}
+ #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#031004;color:var(--verde);
+  border:1px solid var(--verde);padding:10px 18px;border-radius:12px;font-weight:700;z-index:9;opacity:0;transition:opacity .2s;pointer-events:none;white-space:nowrap}
+ #toast.on{opacity:1}
+</style>
+</head>
+<body>
+<div class="hero"><img src="sfondo.jpg" alt="Nova Automation"></div>
+<div id="app"></div>
+<div id="toast"></div>
+<script src="dati.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
