@@ -129,7 +129,8 @@ function disegnaLista() {
       <span class="n">${esc(r.nome)}</span><span class="ip">${esc(r.ip)}</span>
       ${r.note && r.note !== 'esempio' ? `<span class="nt">${esc(r.note)}</span>` : ''}
     </button>`).join('');
-  $('#lista').innerHTML = `<small>${filtro ? ris.length + (ris.length === 1 ? ' risultato' : ' risultati') : MACCHINE.length + ' macchine in tabella'}</small>` +
+  if (!filtro) { $('#lista').innerHTML = ''; return; }
+  $('#lista').innerHTML = `<small>${ris.length + (ris.length === 1 ? ' risultato' : ' risultati')}</small>` +
     (righe || '<div class="msg">Nessun risultato. Prova con meno caratteri.</div>');
 }
 

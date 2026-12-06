@@ -1,4 +1,4 @@
-const V = 'nova-linea-v2';
+const V = 'nova-linea-v3';
 const FILES = ['./', './index.html', './app.js', './dati.js', './nova.css', './manifest.webmanifest', './sfondo.jpg', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
