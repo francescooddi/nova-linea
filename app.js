@@ -146,6 +146,7 @@ async function copia(v) {
 function avvia() {
   $('#app').innerHTML = `
     <div class="box calc" id="calc"></div>
+    <button class="sec" data-act="docs">📚 Documentazione tecnica</button>
     <h1>Cerca macchina / IP</h1>
     ${DATI_ESEMPIO ? '<div class="msg">Dati di esempio: sostituiscili in dati.js con la tabella vera.</div>' : ''}
     <small>Indirizzo IP</small>
