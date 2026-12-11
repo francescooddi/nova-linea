@@ -35,7 +35,7 @@ const DOCS = (() => {
       }
       return r;
     } catch (e) {
-      if (e.name === 'AbortError' || /Failed to fetch|Load failed|NetworkError/i.test(e.message)) throw new Error('Server non raggiungibile (Tailscale acceso?)');
+      if (e.name === 'AbortError' || /Failed to fetch|Load failed|NetworkError/i.test(e.message)) throw new Error('Server non raggiungibile: controlla la connessione');
       throw e;
     } finally { clearTimeout(to); }
   }
@@ -130,7 +130,7 @@ const DOCS = (() => {
       <input type="text" id="surl" placeholder="Indirizzo del server" value="${esc(g('srv_url'))}" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false">
       <input type="text" id="skey" placeholder="Chiave" value="${esc(g('srv_key'))}" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false">
       <button data-act="dsalva">Salva e prova</button>${on() ? '<button class="sec" data-act="dscollega">Scollega</button>' : ''}</div>
-      <small>Serve l'app Tailscale accesa sul telefono. I documenti già aperti si leggono anche senza collegamento.</small>
+      <small>Serve la connessione a internet. I documenti già aperti si leggono anche senza collegamento.</small>
       ${on() ? '<button class="sec" data-act="dcerca" style="margin-top:14px">← Documentazione</button>' : ''}${back}`;
   }
 
